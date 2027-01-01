@@ -16,7 +16,7 @@ Practice for the **speaking part of the Deutsch-Test für Zuwanderer (DTZ)**: 32
 | Türkçe | [`dtz-sprechen-tr.apkg`](https://sebastianam.github.io/dtz-sprechen-anki/dtz-sprechen-tr.apkg) | DTZ konuşma sınavı (A2–B1) için ücretsiz, sesli Anki kartları. |
 | العربية | [`dtz-sprechen-ar.apkg`](https://sebastianam.github.io/dtz-sprechen-anki/dtz-sprechen-ar.apkg) | بطاقات Anki مجانية مع الصوت للامتحان الشفهي DTZ (A2–B1). |
 
-73 cards in each deck. Import only one: they differ only in the translations.
+73 cards in each deck. Import only one: they differ only in the translations. Also on AnkiWeb: [English](https://ankiweb.net/shared/info/1689727886), [Українською](https://ankiweb.net/shared/info/1676951541), [По-русски](https://ankiweb.net/shared/info/1971936615), [Türkçe](https://ankiweb.net/shared/info/1707470250), [بالعربية](https://ankiweb.net/shared/info/154959281).
 
 ## Die mündliche Prüfung
 
